@@ -1,16 +1,16 @@
-### What does this PR do
+#### What does this PR do
 In this section, we specify in a simple and concise grammar what the PR actually does.
 
-### What are the tasks to be completed
+#### What are the tasks to be completed
 Here, we enumerate all or the most important steps to take in order to get the task completed
 
-### How can this be manually tested
+#### How can this be manually tested
 Basically what this section does is to give the tester or the reviewer an insight on how the functionality/feature can be tested
 
-### Any background context
+#### Any background context
 We give any specific/special information that is unique to this very PR, especially concerning the feature. E.g to test this feature, the docker container must be running on at least 3 elasticsearch nodes
 
-### Note
+#### Note
 Any other miscellaneous information can be conveyed here.
 
 ### Screenshot
