@@ -5,3 +5,5 @@
 [File Naming Conventions](https://github.com/ajimae/engineering-playbook/wiki/File-Naming-Conventions)
 
 [Module Import Ordering](https://github.com/ajimae/engineering-playbook/wiki/Module-Import-Ordering)
+
+[Function Declaration](https://github.com/ajimae/engineering-playbook/wiki/Function-Declaration)
