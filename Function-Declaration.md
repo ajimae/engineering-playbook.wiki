@@ -42,7 +42,7 @@ There should be a new line after declaring variables in a function and a new lin
 const capitalize = (sentence) => {
   const patternMatcher = /(^|\s)[a-z]/g;
 
-  const capitalizedWord = sentence.replace(patternMatcher, (sentence: string) => (sentence.toUpperCase()));
+  const capitalizedWord = sentence.replace(patternMatcher, (sentence) => (sentence.toUpperCase()));
 
   return capitalizedWord;
 };
