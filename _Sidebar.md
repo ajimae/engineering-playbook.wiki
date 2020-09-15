@@ -12,5 +12,5 @@
 
 * [Git Conventions](#)
   * [Branch Naming](#)
-  * [Commit Message](#)
+  * [Commit Message](https://github.com/ajimae/engineering-playbook/wiki/Git-Commit-Message)
   * [Pull Request](https://github.com/ajimae/engineering-playbook/wiki/Pull-Request-Format)
