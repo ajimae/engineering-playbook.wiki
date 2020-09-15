@@ -11,7 +11,7 @@
 * [Code Formatting](https://github.com/ajimae/engineering-playbook/wiki/Code-formatting)
 
 * [Git Conventions](#)
-  * [Git Workflow](https://github.com/ajimae/engineering-playbook/wiki/Git-Workflow)
+  * [Git Workflow](https://github.com/ajimae/engineering-playbook/wiki/Git-Workflow-(Rebase))
   * [Branch Naming](https://github.com/ajimae/engineering-playbook/wiki/Branch-Naming)
   * [Commit Message](https://github.com/ajimae/engineering-playbook/wiki/Git-Commit-Message)
   * [Pull Request](https://github.com/ajimae/engineering-playbook/wiki/Pull-Request-Format)
