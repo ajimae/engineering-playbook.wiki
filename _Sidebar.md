@@ -1,13 +1,16 @@
 **Engineering Playbook**
 
-[Home](https://github.com/ajimae/engineering-playbook/wiki)
+* [Home](https://github.com/ajimae/engineering-playbook/wiki)
 
-[File Naming Conventions](https://github.com/ajimae/engineering-playbook/wiki/File-Naming-Conventions)
+* [File Naming Conventions](https://github.com/ajimae/engineering-playbook/wiki/File-Naming-Conventions)
 
-[Module Import Ordering](https://github.com/ajimae/engineering-playbook/wiki/Module-Import-Ordering)
+* [Module Import Ordering](https://github.com/ajimae/engineering-playbook/wiki/Module-Import-Ordering)
 
-[Function Declaration](https://github.com/ajimae/engineering-playbook/wiki/Function-Declaration)
+* [Function Declaration](https://github.com/ajimae/engineering-playbook/wiki/Function-Declaration)
 
-[Code Formatting](https://github.com/ajimae/engineering-playbook/wiki/Code-formatting)
+* [Code Formatting](https://github.com/ajimae/engineering-playbook/wiki/Code-formatting)
 
-[Pull Request Format](https://github.com/ajimae/engineering-playbook/wiki/Pull-Request-Format)
+* [Git Conventions](#)
+  * [Branch Naming](#)
+  * [Commit Message](#)
+  * [Pull Request](https://github.com/ajimae/engineering-playbook/wiki/Pull-Request-Format)
