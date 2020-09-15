@@ -7,3 +7,5 @@
 [Module Import Ordering](https://github.com/ajimae/engineering-playbook/wiki/Module-Import-Ordering)
 
 [Function Declaration](https://github.com/ajimae/engineering-playbook/wiki/Function-Declaration)
+
+[Code Formatting](https://github.com/ajimae/engineering-playbook/wiki/Code-formatting)
