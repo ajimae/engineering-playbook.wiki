@@ -1,23 +1,23 @@
 #### What does this PR do
-In this section, we specify in a simple and concise grammar what the PR actually does.
+- In this section, we specify in a simple and concise grammar what the PR actually does.
 
 #### What are the tasks to be completed
-Here, we enumerate all or the most important steps to take in order to get the task completed
+- Here, we enumerate all or the most important steps to take in order to get the task completed
 
 #### How can this be manually tested
-Basically what this section does is to give the tester or the reviewer an insight on how the functionality/feature can be tested
+- Basically what this section does is to give the tester or the reviewer an insight on how the functionality/feature can be tested
 
 #### Any background context
-We give any specific/special information that is unique to this very PR, especially concerning the feature. E.g to test this feature, the docker container must be running on at least 3 elasticsearch nodes
+- We give any specific/special information that is unique to this very PR, especially concerning the feature. E.g to test this feature, the docker container must be running on at least 3 elasticsearch nodes
 
 #### Note
-Any other miscellaneous information can be conveyed here.
+- Any other miscellaneous information can be conveyed here.
 
 ### Screenshot
-Provide a working screenshot of the feature/functionality.
+- Provide a working screenshot of the feature/functionality.
 
 ### Issue ID
-The Jira issue id goes here
+- The Jira issue id goes here
 
 # Example
 
