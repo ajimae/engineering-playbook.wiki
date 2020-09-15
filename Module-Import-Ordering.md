@@ -1,6 +1,6 @@
 When importing, your import order should adhere to the standards laid out below:
 
-```
+```js
 // third-party libraries
 import dotenv from 'dotenv';
 import * as moment from 'moment';
