@@ -18,3 +18,4 @@
 
 * [GRPC API Documentation](#)
   * [BVN API Doc](https://github.com/ajimae/engineering-playbook/wiki/Bvn-Api-Doc)
+  * [Nimc API Doc](https://github.com/ajimae/engineering-playbook/wiki/Nimc-Api-Doc)
