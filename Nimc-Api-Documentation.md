@@ -1,4 +1,4 @@
-# Nimc Api Documentation
+### Documentation
 
 This documentation specifies how the nimc service can be integrated or used into another service. The nimc service exposes a method/function that accepts an object with valid `nin`, `name` and `data of birth` and returns a json response with some specific keys like `firstName`, `lastName`, `nin` etc.
 
