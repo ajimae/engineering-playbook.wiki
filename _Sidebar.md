@@ -17,6 +17,6 @@
   * [Pull Request](https://github.com/ajimae/engineering-playbook/wiki/Pull-Request-Format)
 
 * [GRPC API Documentation](#)
-  * [BVN API Doc](https://github.com/ajimae/engineering-playbook/wiki/Bvn-Api-Doc)
-  * [Nimc API Doc](https://github.com/ajimae/engineering-playbook/wiki/Nimc-Api-Doc)
+  * [BVN API Doc](https://github.com/ajimae/engineering-playbook/wiki/Bvn-Api-Documentation)
+  * [Nimc API Doc](https://github.com/ajimae/engineering-playbook/wiki/Nimc-Api-Documentation)
   * [Frsc API Doc](https://github.com/ajimae/engineering-playbook/wiki/Frsc-Api-Documentation)
