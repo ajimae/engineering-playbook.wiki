@@ -1,4 +1,4 @@
-# BVN Api Documentation
+### Documentation
 
 This documentation specifies how the bvn service can be integrated or used into another service. The bvn service exposes a method/function that accepts a valid bvn number and returns a json response with some specific keys like **firstName**, **lastName**, **bvn** etc.
 
