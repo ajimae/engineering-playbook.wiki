@@ -1,4 +1,4 @@
-### Api Documentation
+### Documentation
 
 This documentation specifies how the frsc service can be integrated or used into another service. The frsc service exposes a method/function that accepts an object with valid `frscNumber`, `name` and `data of birth` and returns a json response with some specific keys like `firstName`, `lastName`, `frscNumber`, `issuedDate`, `expiryDate` etc.
 
