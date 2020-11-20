@@ -17,7 +17,7 @@ const reqPayload = {
 
 async function fetchCustomerPvcDetails(reqPayload) {
    // call the imported method
-   const pvcData = await pvcFrsc(reqPayload);
+   const pvcData = await getPvc(reqPayload);
    
    return pvcData;
 }
